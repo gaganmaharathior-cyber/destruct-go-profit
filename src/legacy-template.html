@@ -1,0 +1,18 @@
+
+<svg aria-hidden="true" height="0" style="position:absolute" width="0"><filter color-interpolation-filters="sRGB" height="100%" id="wkey" width="100%" x="0" y="0"><fecolormatrix type="matrix" values="1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  -7.5 -14.75 -2.75 0 23.6"></fecolormatrix></filter></svg>
+<video aria-hidden="true" class="bgv" id="vShop" muted="" playsinline="" preload="auto" src="assets/shop.mp4" tabindex="-1"></video><div id="shade"></div><canvas id="dust"></canvas>
+<div id="intro"><canvas aria-label="DESTRUCT GO PROFIT" id="cv" role="img"></canvas><video aria-hidden="true" class="vh" id="vBg" loop="" muted="" playsinline="" preload="auto" src="assets/coast.mp4" tabindex="-1"></video><video aria-hidden="true" class="vh" id="vIntro" muted="" playsinline="" preload="auto" src="assets/intro.mp4" tabindex="-1"></video>
+<div id="load">LOADING<i></i></div>
+<div id="introUi"><p>Reclaimed building materials, pulled from demolition sites and given a second life. Built for SDG 11 and SDG 12.</p><button class="tape" id="enter">Enter the salvage yard</button></div></div>
+<div class="ctl" id="ctl"><button id="skip">Skip intro</button></div>
+<header class="bar"><a class="brand" href="#sites"><span>DESTRUCT</span><span class="b2">-GO-</span><span class="b3">PROFIT</span></a><button class="cartbtn" id="cartBtn">Cart (<span id="cc">0</span>)</button></header>
+<main>
+<section class="sec" id="sites"><div class="wrap"><h1>Where it was saved</h1><p class="lead">Each site below was a building before it was rubble. Choose one to see what came out of it before the wrecking ball.</p><div class="sites" id="siteList"></div></div></section>
+<section class="sec" id="stock"><div class="wrap" id="stockBox"></div></section>
+<section class="sec" id="checkout"><div class="wrap"><h2>Your haul</h2><div class="cols"><div class="panel" id="cartBox"></div><div class="panel"><form id="form"><label>Full name<input autocomplete="name" name="name" required=""/></label><label>Email<input autocomplete="email" name="email" required="" type="email"/></label><label>Delivery address<textarea autocomplete="street-address" name="addr" required="" rows="3"></textarea></label><button class="tape" type="submit">Pay and place order</button><button class="back" id="routeBtn" style="display:block;margin-top:18px" type="button">View delivery route</button></form></div></div><div id="orderMsg"></div></div></section>
+</main>
+<footer>DESTRUCT-GO-PROFIT keeps good material out of landfill. SDG 11, Sustainable cities and communities. SDG 12, Responsible consumption and production.</footer>
+<div id="toast" role="status"></div><div id="veil"></div><div id="pop"><small></small><b></b></div><div id="vig"></div><div id="grain"></div><div class="lb" id="lbT"></div><div class="lb" id="lbB"></div><div id="prog"></div>
+<dialog aria-labelledby="rt" id="route"><div class="rh"><h2 id="rt">Delivery route</h2><button class="rbtn" id="rclose">Close</button></div>
+<div class="rb"><div><div id="rtabs"></div><svg id="map" role="img" viewbox="0 0 1000 640"></svg><button class="rbtn" id="replay" style="margin-top:10px">Replay route</button></div>
+<div><div class="card"><h3>Deliver to</h3><p id="rme"></p></div><div class="card"><h3>Pickup site</h3><p id="rsite"></p></div><div class="card"><h3>Items from this site</h3><p id="ritems"></p></div></div></div></dialog>
